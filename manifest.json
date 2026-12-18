@@ -1,0 +1,10 @@
+{
+  "short_name": "Envuelto",
+  "name": "Envuelto · La Plaza Memes",
+  "lang": "es-CO",
+  "icons": [{ "src": "/plaza.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#ffda3c",
+  "background_color": "#ffda3c"
+}
